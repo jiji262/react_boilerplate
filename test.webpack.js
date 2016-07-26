@@ -1,7 +1,6 @@
-function requireAll(requireContext) {
-  return requireContext.keys().map(requireContext);
-}
+var context = require.context('./test', true, /spec\.js$/);
+context.keys().forEach(context);
 
-var modules = requireAll(require.context("./test", true, /.+\.spec\.jsx?$/));
+var context = require.context('./app', true, /\.jsx?$/);
+context.keys().forEach(context);
 
-module.exports = modules

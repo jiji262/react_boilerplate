@@ -1,5 +1,5 @@
-describe('hello react spec', () => {
-  it('works!!!', () => {
-    expect(true).to.be.true;
+describe('app', function () {
+  it('loads without problems', function () {
+    require('../app/index');
   });
 });
